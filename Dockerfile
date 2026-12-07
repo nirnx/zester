@@ -19,7 +19,7 @@ RUN --mount=type=cache,target=/go/pkg/mod \
     && CGO_ENABLED=0 GOOS=linux go build -o /bin/playground-init ./playground/init \
     && CGO_ENABLED=0 GOOS=linux go build -o /bin/zester-cli ./playground/zester-cli
 
-FROM alpine:3.24
+FROM alpine:3.25
 
 RUN apk add --no-cache ca-certificates curl bash git openssh-client
 
